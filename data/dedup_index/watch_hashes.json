@@ -1,8 +1,8 @@
 {
-  "https://platform.openai.com/docs/deprecations": "4e55bfc851963e78b6a5393585d92a121f8b5c7307621b612bd1c240f95b99fd",
+  "https://platform.openai.com/docs/deprecations": "f65b7be322a7d531d0027d34910a148e9a261241b34924c2895905b1e600e48b",
   "https://docs.claude.com/en/docs/about-claude/model-deprecations": "cb888fec934ad8af8e88886384eb7f4f44f171b9b1825f2ea48db2b73d83920f",
-  "https://ai.google.dev/gemini-api/docs/changelog": "b3d6124ae0dcbe2b634e8ee1ffec2cfd9e637b988194646bbd99685b7879adb2",
-  "https://developers.openai.com/api/docs/changelog": "73a5b4976f0199f5a7e0b5538246cf0530e7adadbb7c80881bda9aad07a7ec1f",
-  "https://www.anthropic.com/news": "90a6e53d7313be0e19508214800a48e73842c75205ac4cb2ad9f004c3dbf82e0",
+  "https://ai.google.dev/gemini-api/docs/changelog": "be391518641c25eff9f6c44bb25d1d1efdad3fbc91c45ea1d98207bef5fbe57b",
+  "https://developers.openai.com/api/docs/changelog": "6bd1aace00939a0f0ba71d217977cfd6947fb75cbc8998dc7798f73714b25336",
+  "https://www.anthropic.com/news": "d075e0aad8d1adc577ff517ec74244d038e4b028512b04cea88321426f205a7f",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/": "2ec56703f19d8d6738db427100b66dad009617e25f02fcddded5e2ef6fa105d0"
 }
