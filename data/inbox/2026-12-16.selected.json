@@ -1,0 +1,3499 @@
+{
+  "date": "2026-12-16",
+  "selected": [
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "MagicPath: Juice 1 \u2014 $4.00/M in, $22.00/M out",
+      "url": "https://openrouter.ai/juice/juice-1",
+      "summary": "context 32000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-15",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "juice/juice-1",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.000022"
+        },
+        "context_length": 32000
+      },
+      "_hash": "ea45f7766e4525c9",
+      "_score": 1.635,
+      "_breakdown": {
+        "blast_radius": 0.35,
+        "decision_relevance": 0.3,
+        "has_runnable_artifact": 0.225,
+        "freshness": 0.12,
+        "interest_signal": 0.0,
+        "source_authority": 0.095,
+        "corroboration_count": 0.0
+      },
+      "_freshness_window": 4,
+      "_vertical_hint": "cost-limits"
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Qwen: Qwen3.8 Flash Next \u2014 $0.15/M in, $0.50/M out",
+      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+      "summary": "context 262144",
+      "is_primary_source": true,
+      "listed_at": "2026-12-15",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "qwen/qwen3.8-flash-next",
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.0000005",
+          "input_cache_read": "0.00000003"
+        },
+        "context_length": 262144
+      },
+      "_hash": "001e6cbb8c7556d5",
+      "_score": 1.635,
+      "_breakdown": {
+        "blast_radius": 0.35,
+        "decision_relevance": 0.3,
+        "has_runnable_artifact": 0.225,
+        "freshness": 0.12,
+        "interest_signal": 0.0,
+        "source_authority": 0.095,
+        "corroboration_count": 0.0
+      },
+      "_freshness_window": 4,
+      "_vertical_hint": "cost-limits"
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "ScaleDown: Toolcall Fast (free) \u2014 $0.00/M in, $0.00/M out",
+      "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+      "summary": "context 100000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-15",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "scaledown/toolcall-fast:free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "context_length": 100000
+      },
+      "_hash": "12320ad497cdb02b",
+      "_score": 1.635,
+      "_breakdown": {
+        "blast_radius": 0.35,
+        "decision_relevance": 0.3,
+        "has_runnable_artifact": 0.225,
+        "freshness": 0.12,
+        "interest_signal": 0.0,
+        "source_authority": 0.095,
+        "corroboration_count": 0.0
+      },
+      "_freshness_window": 4,
+      "_vertical_hint": "cost-limits"
+    }
+  ],
+  "review_candidates": [
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "MagicPath: Juice 1 \u2014 $4.00/M in, $22.00/M out",
+      "url": "https://openrouter.ai/juice/juice-1",
+      "summary": "context 32000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-15",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "juice/juice-1",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.000022"
+        },
+        "context_length": 32000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Qwen: Qwen3.8 Flash Next \u2014 $0.15/M in, $0.50/M out",
+      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+      "summary": "context 262144",
+      "is_primary_source": true,
+      "listed_at": "2026-12-15",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "qwen/qwen3.8-flash-next",
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.0000005",
+          "input_cache_read": "0.00000003"
+        },
+        "context_length": 262144
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "ScaleDown: Toolcall Fast (free) \u2014 $0.00/M in, $0.00/M out",
+      "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+      "summary": "context 100000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-15",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "scaledown/toolcall-fast:free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "context_length": 100000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "DeepSeek: DeepSeek V4.1 Flash 1214 \u2014 $0.15/M in, $0.60/M out",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-14",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000003",
+          "overrides": [
+            {
+              "utc_days": [
+                "saturday",
+                "sunday"
+              ],
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 0,
+              "utc_end": 100,
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 100,
+              "utc_end": 400,
+              "prompt": "0.0000003",
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 400,
+              "utc_end": 600,
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 600,
+              "utc_end": 1000,
+              "prompt": "0.0000003",
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 1000,
+              "utc_end": 0,
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            }
+          ]
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) \u2014 $0.05/M in, $0.20/M out",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-14",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.0000002",
+          "input_cache_read": "0.000000002"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.3 Astra \u2014 $8.00/M in, $40.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-11",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.3-astra",
+        "pricing": {
+          "prompt": "0.000008",
+          "completion": "0.00004",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000004",
+          "input_cache_write": "0.00001",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000016",
+              "completion": "0.00006",
+              "input_cache_read": "0.0000008",
+              "input_cache_write": "0.00002"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.3 Astra (batch) \u2014 $4.00/M in, $20.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-11",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.3-astra:batch",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.000005",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000008",
+              "completion": "0.00003",
+              "input_cache_read": "0.0000004",
+              "input_cache_write": "0.00001"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Google: Nano Banana 3 \u2014 $1.50/M in, $7.50/M out",
+      "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+      "summary": "context 131072",
+      "is_primary_source": true,
+      "listed_at": "2026-12-08",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "google/gemini-nano-banana-3",
+        "pricing": {
+          "prompt": "0.0000015",
+          "completion": "0.0000075",
+          "image_output": "0.00003",
+          "web_search": "0.014"
+        },
+        "context_length": 131072
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Meta: Muse Ember 1.1 (free) \u2014 $0.00/M in, $0.00/M out",
+      "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-08",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "meta/muse-ember-1.1:free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Qwen: Qwen4 35B A3B \u2014 $0.02/M in, $0.14/M out",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-04",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "qwen/qwen4-35b-a3b",
+        "pricing": {
+          "prompt": "0.000000024",
+          "completion": "0.000000144",
+          "input_cache_read": "0.0000000012"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Qwen: Qwen4 35B A3B (TEE) \u2014 $0.03/M in, $0.17/M out",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-04",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "qwen/qwen4-35b-a3b:tee",
+        "pricing": {
+          "prompt": "0.000000029",
+          "completion": "0.000000175",
+          "input_cache_read": "0.00000000145"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "MiniMax: MiniMax M4 \u2014 $0.80/M in, $3.10/M out",
+      "url": "https://openrouter.ai/minimax/minimax-m4",
+      "summary": "context 1000000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-03",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "minimax/minimax-m4",
+        "pricing": {
+          "prompt": "0.0000008",
+          "completion": "0.0000031",
+          "input_cache_read": "0.00000005"
+        },
+        "context_length": 1000000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Recursive: Flint Latest (free) \u2014 $0.00/M in, $0.00/M out",
+      "url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "summary": "context 262144",
+      "is_primary_source": true,
+      "listed_at": "2026-12-02",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "~recursive/flint-latest:free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "context_length": 262144
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Recursive: Flint 1.1 (free) \u2014 $0.00/M in, $0.00/M out",
+      "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "summary": "context 262144",
+      "is_primary_source": true,
+      "listed_at": "2026-12-02",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "recursive/flint-v1.1:free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "context_length": 262144
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Z.ai: GLM 5.4 \u2014 $1.40/M in, $4.40/M out",
+      "url": "https://openrouter.ai/z-ai/glm-5.4",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-02",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "z-ai/glm-5.4",
+        "pricing": {
+          "prompt": "0.0000014",
+          "completion": "0.0000044",
+          "input_cache_read": "0.00000026"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Amazon Ergo \u2014 $1.00/M in, $3.00/M out",
+      "url": "https://openrouter.ai/amazon/ergo-1.0",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-01",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "amazon/ergo-1.0",
+        "pricing": {
+          "prompt": "0.000001",
+          "completion": "0.000003",
+          "web_search": "0.012",
+          "input_cache_read": "0.00000003"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Amazon Ergo (TEE) \u2014 $0.64/M in, $1.99/M out",
+      "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-12-01",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "amazon/ergo-1.0:tee",
+        "pricing": {
+          "prompt": "0.0000006375",
+          "completion": "0.0000019875",
+          "input_cache_read": "0.00000002135625"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "ScaleDown: Toolcall (free) \u2014 $0.00/M in, $0.00/M out",
+      "url": "https://openrouter.ai/scaledown/toolcall:free",
+      "summary": "context 1000000",
+      "is_primary_source": true,
+      "listed_at": "2026-12-01",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "scaledown/toolcall:free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "context_length": 1000000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Google: Gemini Hydrogen Latest \u2014 $1.50/M in, $7.50/M out",
+      "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-30",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "~google/gemini-hydrogen-latest",
+        "pricing": {
+          "prompt": "0.0000015",
+          "completion": "0.0000075",
+          "image": "0.0000015",
+          "audio": "0.0000015",
+          "input_audio_cache": "0.000000075",
+          "web_search": "0.014",
+          "internal_reasoning": "0.0000075",
+          "input_cache_read": "0.000000075",
+          "input_cache_write": "0.0000000833333333333333"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Google: Gemini Carbon Latest \u2014 $4.00/M in, $20.00/M out",
+      "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-30",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "~google/gemini-carbon-latest",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "image": "0.000004",
+          "audio": "0.000004",
+          "input_audio_cache": "0.0000002",
+          "web_search": "0.014",
+          "internal_reasoning": "0.00002",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.000000375"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Google: Gemini Neon Latest \u2014 $3.00/M in, $15.00/M out",
+      "url": "https://openrouter.ai/~google/gemini-neon-latest",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-30",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "~google/gemini-neon-latest",
+        "pricing": {
+          "prompt": "0.000003",
+          "completion": "0.000015",
+          "image": "0.000003",
+          "audio": "0.000003",
+          "input_audio_cache": "0.00000015",
+          "web_search": "0.014",
+          "internal_reasoning": "0.000015",
+          "input_cache_read": "0.00000015",
+          "input_cache_write": "0.0000000833333333333333"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "MoonshotAI: Kimi Pro Latest \u2014 $0.21/M in, $8.10/M out",
+      "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-30",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "~moonshotai/kimi-pro-latest",
+        "pricing": {
+          "prompt": "0.00000021",
+          "completion": "0.0000081",
+          "input_cache_read": "0.00000018"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "StepFun: Step 5 \u2014 $1.00/M in, $2.70/M out",
+      "url": "https://openrouter.ai/stepfun/step-5",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-30",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "stepfun/step-5",
+        "pricing": {
+          "prompt": "0.000001",
+          "completion": "0.0000027",
+          "input_cache_read": "0.0000001"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "inclusionAI: LingSante 3.1 Air VL \u2014 $0.12/M in, $0.36/M out",
+      "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+      "summary": "context 131072",
+      "is_primary_source": true,
+      "listed_at": "2026-11-26",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "inclusionai/lingsante-3.1-air-vl",
+        "pricing": {
+          "prompt": "0.00000012",
+          "completion": "0.00000036",
+          "input_cache_read": "0.000000024"
+        },
+        "context_length": 131072
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "inclusionAI: Ling 3.2 Air \u2014 $0.50/M in, $1.00/M out",
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+      "summary": "context 262144",
+      "is_primary_source": true,
+      "listed_at": "2026-11-25",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "inclusionai/ling-3.2-air",
+        "pricing": {
+          "prompt": "0.0000005",
+          "completion": "0.000001",
+          "input_cache_read": "0.00000005"
+        },
+        "context_length": 262144
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Upstage: Solar Mini 4.5 \u2014 $0.03/M in, $0.12/M out",
+      "url": "https://openrouter.ai/upstage/solar-mini-4-5",
+      "summary": "context 524288",
+      "is_primary_source": true,
+      "listed_at": "2026-11-24",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "upstage/solar-mini-4-5",
+        "pricing": {
+          "prompt": "0.00000003",
+          "completion": "0.00000012",
+          "input_cache_read": "0.000000003"
+        },
+        "context_length": 524288
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Upstage: Solar Pro 4 Contributor \u2014 $0.09/M in, $0.36/M out",
+      "url": "https://openrouter.ai/upstage/solar-pro-4-contributor",
+      "summary": "context 524288",
+      "is_primary_source": true,
+      "listed_at": "2026-11-24",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "upstage/solar-pro-4-contributor",
+        "pricing": {
+          "prompt": "0.00000009",
+          "completion": "0.00000036",
+          "input_cache_read": "0.000000018"
+        },
+        "context_length": 524288
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Xiaomi: MiMo-V2.6-Flash-MOPD \u2014 $0.50/M in, $1.00/M out",
+      "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-23",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "xiaomi/mimo-v2.6-flash-mopd",
+        "pricing": {
+          "prompt": "0.0000005",
+          "completion": "0.000001",
+          "input_cache_read": "0.00000005"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Thinking Machines: Inkling 2 Mini \u2014 $0.07/M in, $0.30/M out",
+      "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-21",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "thinkingmachines/inkling-2-mini",
+        "pricing": {
+          "prompt": "0.000000075",
+          "completion": "0.0000003",
+          "input_cache_read": "0.000000015"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Thinking Machines: Inkling 2 Mini (TEE) \u2014 $0.02/M in, $0.10/M out",
+      "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+      "summary": "context 262144",
+      "is_primary_source": true,
+      "listed_at": "2026-11-21",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "thinkingmachines/inkling-2-mini:tee",
+        "pricing": {
+          "prompt": "0.0000000241",
+          "completion": "0.0000000965",
+          "input_cache_read": "0.0000000113993"
+        },
+        "context_length": 262144
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "RadixArk: DaisyRose 27B \u2014 $0.15/M in, $1.88/M out",
+      "url": "https://openrouter.ai/radixark/daisyrose-27b",
+      "summary": "context 262144",
+      "is_primary_source": true,
+      "listed_at": "2026-11-21",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "radixark/daisyrose-27b",
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.000001875",
+          "input_cache_read": "0.0000000375"
+        },
+        "context_length": 262144
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Mistral: Pixtral Large 2502 \u2014 $2.00/M in, $6.00/M out",
+      "url": "https://openrouter.ai/mistralai/pixtral-large-2502",
+      "summary": "context 128000",
+      "is_primary_source": true,
+      "listed_at": "2026-11-20",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "mistralai/pixtral-large-2502",
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000006"
+        },
+        "context_length": 128000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Google: Gemini 4 Neon \u2014 $3.00/M in, $15.00/M out",
+      "url": "https://openrouter.ai/google/gemini-4-neon",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-18",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "google/gemini-4-neon",
+        "pricing": {
+          "prompt": "0.000003",
+          "completion": "0.000015",
+          "image": "0.000003",
+          "audio": "0.000003",
+          "input_audio_cache": "0.00000015",
+          "web_search": "0.014",
+          "internal_reasoning": "0.000015",
+          "input_cache_read": "0.00000015",
+          "input_cache_write": "0.0000000833333333333333"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "Google: Gemini 4 Neon (batch) \u2014 $1.50/M in, $7.50/M out",
+      "url": "https://openrouter.ai/google/gemini-4-neon:batch",
+      "summary": "context 1048576",
+      "is_primary_source": true,
+      "listed_at": "2026-11-18",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "google/gemini-4-neon:batch",
+        "pricing": {
+          "prompt": "0.0000015",
+          "completion": "0.0000075",
+          "image": "0.0000015",
+          "audio": "0.0000015",
+          "input_audio_cache": "0.000000075",
+          "web_search": "0.014",
+          "internal_reasoning": "0.0000075",
+          "input_cache_read": "0.000000075",
+          "input_cache_write": "0.0000000833333333333333"
+        },
+        "context_length": 1048576
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.2 Astra Pro \u2014 $8.00/M in, $40.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-11-17",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.2-astra-pro",
+        "pricing": {
+          "prompt": "0.000008",
+          "completion": "0.00004",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000004",
+          "input_cache_write": "0.00001",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000016",
+              "completion": "0.00006",
+              "input_cache_read": "0.0000008",
+              "input_cache_write": "0.00002"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.2 Astra Pro (batch) \u2014 $4.00/M in, $20.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.2-astra-pro:batch",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-11-17",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.2-astra-pro:batch",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.000005",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000008",
+              "completion": "0.00003",
+              "input_cache_read": "0.0000004",
+              "input_cache_write": "0.00001"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.2 Astra \u2014 $8.00/M in, $40.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.2-astra",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-11-17",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.2-astra",
+        "pricing": {
+          "prompt": "0.000008",
+          "completion": "0.00004",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000004",
+          "input_cache_write": "0.00001",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000016",
+              "completion": "0.00006",
+              "input_cache_read": "0.0000008",
+              "input_cache_write": "0.00002"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.2 Astra (batch) \u2014 $4.00/M in, $20.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.2-astra:batch",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-11-17",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.2-astra:batch",
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.000005",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000008",
+              "completion": "0.00003",
+              "input_cache_read": "0.0000004",
+              "input_cache_write": "0.00001"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.2 Sol Pro \u2014 $2.00/M in, $10.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-11-17",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.2-sol-pro",
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000001",
+          "input_cache_write": "0.0000025",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000004",
+              "completion": "0.000015",
+              "input_cache_read": "0.0000002",
+              "input_cache_write": "0.000005"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "openrouter:models",
+      "kind": "pricing",
+      "vertical": "cost-limits",
+      "title": "OpenAI: GPT-6.2 Sol Pro (batch) \u2014 $1.00/M in, $5.00/M out",
+      "url": "https://openrouter.ai/openai/gpt-6.2-sol-pro:batch",
+      "summary": "context 1050000",
+      "is_primary_source": true,
+      "listed_at": "2026-11-17",
+      "published_at": null,
+      "signals": {},
+      "raw": {
+        "id": "openai/gpt-6.2-sol-pro:batch",
+        "pricing": {
+          "prompt": "0.000001",
+          "completion": "0.000005",
+          "web_search": "0.01",
+          "input_cache_read": "0.00000005",
+          "input_cache_write": "0.00000125",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.000002",
+              "completion": "0.0000075",
+              "input_cache_read": "0.0000001",
+              "input_cache_write": "0.0000025"
+            }
+          ]
+        },
+        "context_length": 1050000
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational, license:mit, eval-results",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-12",
+      "signals": {
+        "downloads": 22018,
+        "likes": 2834
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results, endpoints_compatible, region:us",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-03",
+      "signals": {
+        "downloads": 331870,
+        "likes": 9924
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration, imatrix, atomic-chat",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-04",
+      "signals": {
+        "downloads": 12116254,
+        "likes": 3826
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "summary": "diffusers, safetensors, image-to-image, image-editing, text-to-image, image-generation, diffusion, flow-matching",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-01",
+      "signals": {
+        "downloads": 7989,
+        "likes": 1207
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-03",
+      "signals": {
+        "downloads": 31858394,
+        "likes": 4015
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "summary": "gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, qwen4",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-05",
+      "signals": {
+        "downloads": 4766974,
+        "likes": 2262
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "summary": "ace-music, safetensors, music, music-generation, song-generation, text-to-music, looped-transformer, text-to-audio",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-11",
+      "signals": {
+        "downloads": 6745,
+        "likes": 863
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "summary": "transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-08",
+      "signals": {
+        "downloads": 14787,
+        "likes": 1581
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "summary": "diffusion-single-file, comfyui, ideogram, image-to-image, image-editing, text-to-image, license:other, region:us",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-07",
+      "signals": {
+        "downloads": 384341,
+        "likes": 1032
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "summary": "transformers, safetensors, qwen4_moe, image-text-to-text, qwen4, moe, reasoning, efficient-thinking",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-07",
+      "signals": {
+        "downloads": 4050,
+        "likes": 560
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "SteelmanLabs/Dexter-1-0.8B",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "summary": "safetensors, computer use, browser use, gui agents, vla, action, robotics, en",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-10",
+      "signals": {
+        "downloads": 1572,
+        "likes": 490
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "thinkingmachines/Inkling-2-Mini-Base",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "summary": "transformers, safetensors, inkling2_loop, image-text-to-text, moe, license:apache-2.0, endpoints_compatible, 8-bit",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-09",
+      "signals": {
+        "downloads": 5783,
+        "likes": 442
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "summary": "transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-04",
+      "signals": {
+        "downloads": 33259,
+        "likes": 1089
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "summary": "diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video, text-to-audio, video-to-audio",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-07-23",
+      "signals": {
+        "downloads": 3297334,
+        "likes": 15801
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "google/magenta-realtime-3",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "summary": "magenta-realtime-3, tflite, text-to-audio, audio-to-audio, arxiv:2508.04651, arxiv:2508.05207, arxiv:2205.01917, arxiv:2208.12415",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-07",
+      "signals": {
+        "downloads": 19452,
+        "likes": 580
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "Cloudflare/clef-2",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "summary": "transformers, safetensors, qwen4_moe, image-text-to-text, clef, cloudflare, systemone, decision-model",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-08",
+      "signals": {
+        "downloads": 2170,
+        "likes": 396
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "BILGEM-AI/Bilge-9B-base",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+      "summary": "transformers, safetensors, qwen3, text-generation, B\u0130LGEM, tr, en, license:other",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-07-17",
+      "signals": {
+        "downloads": 5710,
+        "likes": 543
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "summary": "gguf, llama-cpp, abliterated, uncensored, quantization, tensor-transplant, unsloth, dynamic",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-04",
+      "signals": {
+        "downloads": 6740275,
+        "likes": 1303
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "facebook/universal-brain-base",
+      "url": "https://huggingface.co/facebook/universal-brain-base",
+      "summary": "pytorch, safetensors, brain-decoding, eeg, fmri, fnirs, ieeg, meg",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-02",
+      "signals": {
+        "downloads": 44496,
+        "likes": 485
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "summary": "gguf, qwen4, moe, imatrix, gsq, rco, cybersecurity, red-teaming",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-07",
+      "signals": {
+        "downloads": 1241772,
+        "likes": 581
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language, image-text-to-text, custom_code",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-25",
+      "signals": {
+        "downloads": 44080,
+        "likes": 3362
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "facebook/grog3d",
+      "url": "https://huggingface.co/facebook/grog3d",
+      "summary": "safetensors, grog3d, 3d, scene-reconstruction, sparse-view, multi-view, mesh, flow-matching",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-26",
+      "signals": {
+        "downloads": 746,
+        "likes": 394
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "strata-engine/Qwen4-35B-A3B-Strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "summary": "gguf, strata, qwen, qwen4, moe, quantization, mtp, text-generation",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-04",
+      "signals": {
+        "downloads": 2022576,
+        "likes": 1133
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe, base_model:thinkingmachines/Inkling-2-Mini-Base, base_model:finetune:thinkingmachines/Inkling-2-Mini-Base",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-17",
+      "signals": {
+        "downloads": 499565,
+        "likes": 4498
+      }
+    },
+    {
+      "source": "huggingface:models",
+      "kind": "model_weights",
+      "vertical": "models-releases",
+      "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "summary": "gguf, unsloth, deepseek, image-text-to-text, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, license:mit, endpoints_compatible",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-14",
+      "signals": {
+        "downloads": 32508,
+        "likes": 239
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "Vyber07/cyber-security",
+      "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
+      "summary": "task_categories:text-generation, task_categories:question-answering, language:en, license:apache-2.0, size_categories:n<1K, format:json, modality:text, library:datasets",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-05-30",
+      "signals": {
+        "downloads": 164008,
+        "likes": 3397
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "google/physical-engineerings-last-exam",
+      "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
+      "summary": "benchmark:official, benchmark:eval-yaml, task_categories:text-generation, task_categories:question-answering, language:en, license:cc-by-4.0, size_categories:n<1K, format:parquet",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-10-18",
+      "signals": {
+        "downloads": 998700,
+        "likes": 737
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "harness-hub/UltraTerminal",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "summary": "language:en, license:other, size_categories:1K<n<10K, format:json, modality:text, library:datasets, library:pandas, library:polars",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-27",
+      "signals": {
+        "downloads": 37173,
+        "likes": 617
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+      "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain",
+      "summary": "language:en, license:cc-by-nc-4.0, region:us, cybersecurity, dfir, digital-forensics, incident-response, threat-hunting",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-07",
+      "signals": {
+        "downloads": 9944,
+        "likes": 416
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "RPGForgeAI/librivox-character-voices",
+      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
+      "summary": "task_categories:text-to-speech, language:en, license:cc0-1.0, license:cc-by-4.0, size_categories:1K<n<10K, format:audiofolder, modality:audio, modality:text",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-03",
+      "signals": {
+        "downloads": 13940,
+        "likes": 482
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "commoncrawl/atlantic-cc-v1.0",
+      "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+      "summary": "task_categories:text-generation, license:other, size_categories:10B<n<100B, format:parquet, modality:tabular, modality:text, library:datasets, library:dask",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-04",
+      "signals": {
+        "downloads": 106859,
+        "likes": 533
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "nvidia/simready-assets",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "summary": "license:cc-by-4.0, region:us, simready",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-06-29",
+      "signals": {
+        "downloads": 2407183,
+        "likes": 2388
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "AmphionLive/EmiliaDuplex",
+      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
+      "summary": "task_categories:audio-to-audio, task_categories:question-answering, license:apache-2.0, size_categories:1M<n<10M, format:parquet, modality:audio, modality:text, modality:timeseries",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-07",
+      "signals": {
+        "downloads": 99988,
+        "likes": 321
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "summary": "task_categories:text-generation, task_categories:question-answering, language:en, license:apache-2.0, size_categories:10K<n<100K, format:json, modality:text, library:datasets",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-09-02",
+      "signals": {
+        "downloads": 4692,
+        "likes": 965
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "weightspacelabs/theta-embeddings",
+      "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings",
+      "summary": "task_categories:feature-extraction, license:mit, size_categories:100K<n<1M, format:parquet, modality:text, modality:timeseries, library:datasets, library:dask",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-03",
+      "signals": {
+        "downloads": 1093,
+        "likes": 324
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "summary": "task_categories:text-generation, language:en, language:zh, language:ja, license:mit, size_categories:1K<n<10K, format:json, modality:image",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-29",
+      "signals": {
+        "downloads": 41541,
+        "likes": 532
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "harness-hub/UltraCyber",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraCyber",
+      "summary": "language:en, license:mit, size_categories:1K<n<10K, format:json, modality:tabular, modality:text, library:datasets, library:pandas",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-02",
+      "signals": {
+        "downloads": 4147,
+        "likes": 357
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "biglam/europeana-newspaper-photographs",
+      "url": "https://huggingface.co/datasets/biglam/europeana-newspaper-photographs",
+      "summary": "task_categories:image-feature-extraction, task_categories:zero-shot-image-classification, task_categories:image-to-text, multilinguality:multilingual, source_datasets:biglam/europeana_newspapers_images, source_datasets:biglam/europeana_newspapers, language:sr, language:et",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-10",
+      "signals": {
+        "downloads": 2257,
+        "likes": 143
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "DSFFGFG456/fable-5-coding-and-debugging-traces",
+      "url": "https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces",
+      "summary": "task_categories:text-generation, annotations_creators:machine-generated, language:en, license:cc-by-4.0, size_categories:10K<n<100K, format:parquet, modality:tabular, modality:text",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-08-05",
+      "signals": {
+        "downloads": 3100,
+        "likes": 112
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "markov-ai/cad-1000-hours",
+      "url": "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
+      "summary": "license:cc-by-nc-4.0, modality:document, modality:video, region:us",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-08-21",
+      "signals": {
+        "downloads": 85574,
+        "likes": 932
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "ArnieRamesh/CounterStrike-Dataset",
+      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
+      "summary": "task_categories:reinforcement-learning, task_categories:image-segmentation, task_categories:depth-estimation, task_categories:object-detection, license:cc-by-nc-4.0, size_categories:100K<n<1M, modality:video, modality:audio",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-07",
+      "signals": {
+        "downloads": 60009,
+        "likes": 517
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "LumineResearch/Lumine2-data",
+      "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
+      "summary": "language:zh, license:cc-by-4.0, size_categories:1K<n<10K, modality:video, library:webdataset, arxiv:2612.02332, region:us, gaming",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-30",
+      "signals": {
+        "downloads": 59073,
+        "likes": 578
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "WhitzardAgent/CyberSecurity-1M",
+      "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M",
+      "summary": "task_categories:text-generation, task_categories:summarization, task_categories:question-answering, task_categories:text-classification, task_ids:language-modeling, task_ids:news-articles-summarization, task_ids:open-domain-qa, task_ids:topic-classification",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-05-08",
+      "signals": {
+        "downloads": 2118,
+        "likes": 308
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "RSI-Exam/RSI-Exam-1.0",
+      "url": "https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0",
+      "summary": "task_categories:other, language:en, license:mit, size_categories:n<1K, arxiv:2612.12838, region:us, recursive-self-improvement, autonomous-research",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-07",
+      "signals": {
+        "downloads": 3238,
+        "likes": 223
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "TheAgenticDataCompany/open-yap-1k",
+      "url": "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
+      "summary": "task_categories:audio-to-audio, task_categories:automatic-speech-recognition, task_categories:text-to-speech, annotations_creators:machine-generated, language_creators:crowdsourced, language:en, license:cc-by-4.0, size_categories:n<1K",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-09-02",
+      "signals": {
+        "downloads": 9466,
+        "likes": 661
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "AxiomicLabs/DCLM-X",
+      "url": "https://huggingface.co/datasets/AxiomicLabs/DCLM-X",
+      "summary": "language:en, license:other, size_categories:10M<n<100M, format:parquet, modality:tabular, modality:text, library:datasets, library:dask",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-12-05",
+      "signals": {
+        "downloads": 2362,
+        "likes": 207
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "ibrahimhamamci/CT-RATE",
+      "url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+      "summary": "task_categories:image-to-text, task_categories:text-to-image, task_categories:image-classification, task_categories:question-answering, task_categories:visual-question-answering, task_categories:zero-shot-classification, language:en, license:cc-by-nc-sa-4.0",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2024-02-09",
+      "signals": {
+        "downloads": 165879,
+        "likes": 664
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "nvidia/USDCraft-Daily-10K",
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+      "summary": "task_categories:robotics, license:apache-2.0, size_categories:10K<n<100K, format:csv, modality:3d, modality:image, modality:tabular, modality:text",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2026-11-27",
+      "signals": {
+        "downloads": 304065,
+        "likes": 479
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "HuggingFaceFW/fineweb",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+      "summary": "task_categories:text-generation, language:en, license:odc-by, size_categories:10B<n<100B, format:parquet, modality:tabular, modality:text, library:datasets",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2024-04-18",
+      "signals": {
+        "downloads": 467047,
+        "likes": 3780
+      }
+    },
+    {
+      "source": "huggingface:datasets",
+      "kind": "dataset",
+      "vertical": "claims-risks",
+      "title": "microsoft/Dayhoff",
+      "url": "https://huggingface.co/datasets/microsoft/Dayhoff",
+      "summary": "size_categories:1B<n<10B, format:arrow, modality:text, library:datasets, library:mlcroissant, arxiv:2308.05326, region:us",
+      "is_primary_source": true,
+      "shipped_artifact": true,
+      "published_at": "2025-03-27",
+      "signals": {
+        "downloads": 2919,
+        "likes": 148
+      }
+    },
+    {
+      "source": "watch:https://developers.openai.com/api/docs/changelog",
+      "kind": "vendor_release",
+      "vertical": "models-releases",
+      "title": "CHANGED: https://developers.openai.com/api/docs/changelog",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "summary": "The text of this page changed since the last check. Diff it by hand and find what moved \u2014 this is a lead, not a story.",
+      "is_primary_source": true,
+      "published_at": null,
+      "discovered_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "watch:https://www.anthropic.com/news",
+      "kind": "vendor_release",
+      "vertical": "models-releases",
+      "title": "CHANGED: https://www.anthropic.com/news",
+      "url": "https://www.anthropic.com/news",
+      "summary": "The text of this page changed since the last check. Diff it by hand and find what moved \u2014 this is a lead, not a story.",
+      "is_primary_source": true,
+      "published_at": null,
+      "discovered_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "watch:https://platform.openai.com/docs/deprecations",
+      "kind": "deprecation",
+      "vertical": "claims-risks",
+      "title": "CHANGED: https://platform.openai.com/docs/deprecations",
+      "url": "https://platform.openai.com/docs/deprecations",
+      "summary": "The text of this page changed since the last check. Diff it by hand and find what moved \u2014 this is a lead, not a story.",
+      "is_primary_source": true,
+      "published_at": null,
+      "discovered_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "watch:https://ai.google.dev/gemini-api/docs/changelog",
+      "kind": "vendor_release",
+      "vertical": "models-releases",
+      "title": "CHANGED: https://ai.google.dev/gemini-api/docs/changelog",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "summary": "The text of this page changed since the last check. Diff it by hand and find what moved \u2014 this is a lead, not a story.",
+      "is_primary_source": true,
+      "published_at": null,
+      "discovered_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "hproxy-com/free-proxy-list \u2014 Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and ",
+      "url": "https://github.com/hproxy-com/free-proxy-list",
+      "summary": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 113
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "phbronson999/ifs-dev-mcp \u2014 MCP server that helps an AI agent write IFS Cloud customization (Cust layer) code",
+      "url": "https://github.com/phbronson999/ifs-dev-mcp",
+      "summary": "MCP server that helps an AI agent write IFS Cloud customization (Cust layer) code",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "fyodoriv/agentbrew \u2014 Skill manager and sync engine for AI coding tools \u2014 sync skills, MCP servers, rules, and commands across every AI coding",
+      "url": "https://github.com/fyodoriv/agentbrew",
+      "summary": "Skill manager and sync engine for AI coding tools \u2014 sync skills, MCP servers, rules, and commands across every AI coding agent",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 2
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "neo4j-labs/neo4j-mcp-canary \u2014 canary fork of the official neo4j MCP server",
+      "url": "https://github.com/neo4j-labs/neo4j-mcp-canary",
+      "summary": "canary fork of the official neo4j MCP server",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 2
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "CollinCraig/sitl-mcp-guard \u2014 MCP server and MAVLink bounds checker for ArduPilot Copter SITL",
+      "url": "https://github.com/CollinCraig/sitl-mcp-guard",
+      "summary": "MCP server and MAVLink bounds checker for ArduPilot Copter SITL",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "Lkkisme/winglide \u2014 Pure-Rust Windows desktop MCP server, white-glass voice orb & visual copilot \u2014 zero focus/mouse steal",
+      "url": "https://github.com/Lkkisme/winglide",
+      "summary": "Pure-Rust Windows desktop MCP server, white-glass voice orb & visual copilot \u2014 zero focus/mouse steal",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "moonsongsoo/s-mesh-mcp \u2014 Remote MCP server for S-Mesh (s-mesh.com): let Claude drive your S-Mesh 3D pre-processor page",
+      "url": "https://github.com/moonsongsoo/s-mesh-mcp",
+      "summary": "Remote MCP server for S-Mesh (s-mesh.com): let Claude drive your S-Mesh 3D pre-processor page",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "Hondarer/backscratcher-mcp \u2014 MCP server that runs on the remote host over SSH stdio. Agents can operate Windows and Linux even when port forwarding a",
+      "url": "https://github.com/Hondarer/backscratcher-mcp",
+      "summary": "MCP server that runs on the remote host over SSH stdio. Agents can operate Windows and Linux even when port forwarding and SFTP are disabled.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "Pseud0n1nja/baopilot \u2014 AI agents write Baochip BIO drivers; the chip's open RTL checks every pulse. MCP server + timing contracts.",
+      "url": "https://github.com/Pseud0n1nja/baopilot",
+      "summary": "AI agents write Baochip BIO drivers; the chip's open RTL checks every pulse. MCP server + timing contracts.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "damix96/procwatch \u2014 Native Rust Windows process runner, tini-style signal forwarder, hybrid ETW behavior monitor & shared MCP Hub server for",
+      "url": "https://github.com/damix96/procwatch",
+      "summary": "Native Rust Windows process runner, tini-style signal forwarder, hybrid ETW behavior monitor & shared MCP Hub server for AI agents",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "jmylchreest/aide \u2014 Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, ",
+      "url": "https://github.com/jmylchreest/aide",
+      "summary": "Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 19
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "hyunsungko/preference-survey \u2014 AI \ub300\ud654 \uc120\ud638 \uc9c4\ub2e8 \u2014 \uc30d\ub300\ube44\uad50 \uc124\ubb38\uc73c\ub85c AI \ub2f5\ubcc0 \uc120\ud638\ub97c \ucc3e\uc544 CLAUDE.md \uc9c0\uce68\uc73c\ub85c \ubc14\uafb8\ub294 Claude Code \uc2a4\ud0ac",
+      "url": "https://github.com/hyunsungko/preference-survey",
+      "summary": "AI \ub300\ud654 \uc120\ud638 \uc9c4\ub2e8 \u2014 \uc30d\ub300\ube44\uad50 \uc124\ubb38\uc73c\ub85c AI \ub2f5\ubcc0 \uc120\ud638\ub97c \ucc3e\uc544 CLAUDE.md \uc9c0\uce68\uc73c\ub85c \ubc14\uafb8\ub294 Claude Code \uc2a4\ud0ac",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "zexindai/quota-calendar \u2014 \u5c06 Codex\u3001Claude Code \u548c Antigravity \u7684\u6bcf\u5468\u548c 5 \u5c0f\u65f6\u989d\u5ea6\u5237\u65b0\u65f6\u95f4\u540c\u6b65\u5230 Google \u65e5\u5386\uff0c\u652f\u6301\u63d0\u9192\u548c\u53ef\u9009\u7684\u81ea\u52a8\u5524\u9192\u3002 | Sync weekly and 5-hour quota resets for C",
+      "url": "https://github.com/zexindai/quota-calendar",
+      "summary": "\u5c06 Codex\u3001Claude Code \u548c Antigravity \u7684\u6bcf\u5468\u548c 5 \u5c0f\u65f6\u989d\u5ea6\u5237\u65b0\u65f6\u95f4\u540c\u6b65\u5230 Google \u65e5\u5386\uff0c\u652f\u6301\u63d0\u9192\u548c\u53ef\u9009\u7684\u81ea\u52a8\u5524\u9192\u3002 | Sync weekly and 5-hour quota resets for Codex, Claude Code, and Antigravity to Google Calendar, with reminders and optional wake-ups.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "stablyai/orca \u2014 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,",
+      "url": "https://github.com/stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 185986
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "nace-ai/drexpactor \u2014 Compaction with teeth, decided by Drex: the session is cut, not summarised, and what was cut comes back by asking. For p",
+      "url": "https://github.com/nace-ai/drexpactor",
+      "summary": "Compaction with teeth, decided by Drex: the session is cut, not summarised, and what was cut comes back by asking. For pi, Claude Code and Codex.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 1
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "ZensHQ/call-grokbot \u2014 By Zens AI. Call your existing Grok Bots from Codex and Claude Code with official browser login.",
+      "url": "https://github.com/ZensHQ/call-grokbot",
+      "summary": "By Zens AI. Call your existing Grok Bots from Codex and Claude Code with official browser login.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 7
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "imMamdouhaboammar/agent-kernel \u2014 Local governance, memory, failure lessons, and architecture guardrails for Claude Code, Codex, Cursor, Gemini CLI, and o",
+      "url": "https://github.com/imMamdouhaboammar/agent-kernel",
+      "summary": "Local governance, memory, failure lessons, and architecture guardrails for Claude Code, Codex, Cursor, Gemini CLI, and other AI coding agents.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 5
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "agentlas-ai/agentlas-desktop \u2014 Open-source macOS control room for running local AI agent teams with Claude Code, Codex, Gemini, and BYOK runtimes.",
+      "url": "https://github.com/agentlas-ai/agentlas-desktop",
+      "summary": "Open-source macOS control room for running local AI agent teams with Claude Code, Codex, Gemini, and BYOK runtimes.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 10
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "sternlook/forensicdbg \u2014 Connects Claude Code and other AI assistants to ForensicDbg, the Windows crash dump debugger.",
+      "url": "https://github.com/sternlook/forensicdbg",
+      "summary": "Connects Claude Code and other AI assistants to ForensicDbg, the Windows crash dump debugger.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "sidhanthapoddar99/claude-swap-rs \u2014 Fast multi-account switcher for Claude Code, in Rust. Named profiles, per-terminal activation, shared history.",
+      "url": "https://github.com/sidhanthapoddar99/claude-swap-rs",
+      "summary": "Fast multi-account switcher for Claude Code, in Rust. Named profiles, per-terminal activation, shared history.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 2
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "jmylchreest/aide \u2014 Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, ",
+      "url": "https://github.com/jmylchreest/aide",
+      "summary": "Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 19
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "techjourney001/cdd-remediation-lakehouse \u2014 End-to-end CDD/KYC remediation pipeline on Databricks with simulated bank data: PySpark medallion architecture, dbt, dat",
+      "url": "https://github.com/techjourney001/cdd-remediation-lakehouse",
+      "summary": "End-to-end CDD/KYC remediation pipeline on Databricks with simulated bank data: PySpark medallion architecture, dbt, data quality tests, Airflow orchestration, CI/CD with GitHub Actions, and entity-resolution network analysis.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "narey83/headgate \u2014 Multi-tenant firewall orchestration with HeadGate and EdgeGate. Explore the architecture, isolated virtual firewalls, au",
+      "url": "https://github.com/narey83/headgate",
+      "summary": "Multi-tenant firewall orchestration with HeadGate and EdgeGate. Explore the architecture, isolated virtual firewalls, automatic rollback and management console.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "0xv1n/trashforge \u2014 Multi-agent software development orchestration built for Rex",
+      "url": "https://github.com/0xv1n/trashforge",
+      "summary": "Multi-agent software development orchestration built for Rex",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "Les-Sherpas/overlord \u2014 Orchestrates a main agent session and its worker sessions on one Mac: merge slots, reviews, upgrades and a web app, run ",
+      "url": "https://github.com/Les-Sherpas/overlord",
+      "summary": "Orchestrates a main agent session and its worker sessions on one Mac: merge slots, reviews, upgrades and a web app, run on omp.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "timberay/resource-aware-orchestrator \u2014 An intelligent job orchestrator designed to prevent server overload by monitoring real-time CPU/memory usage before trig",
+      "url": "https://github.com/timberay/resource-aware-orchestrator",
+      "summary": "An intelligent job orchestrator designed to prevent server overload by monitoring real-time CPU/memory usage before triggering batch processes.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 1
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "ry-diffusion/moe \u2014 Desktop app that runs coding agents (Claude Code, Codex) over ACP, with an orchestrator, git-worktree workers, a kanban ",
+      "url": "https://github.com/ry-diffusion/moe",
+      "summary": "Desktop app that runs coding agents (Claude Code, Codex) over ACP, with an orchestrator, git-worktree workers, a kanban board and sandboxed WebAssembly plugins.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 3
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "OleSpjeldnas/ai-ops-triage-workflow-demo \u2014 Controlled-Environment Demonstration: Fail-closed AI ops triage & HITL workflow orchestrator",
+      "url": "https://github.com/OleSpjeldnas/ai-ops-triage-workflow-demo",
+      "summary": "Controlled-Environment Demonstration: Fail-closed AI ops triage & HITL workflow orchestrator",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "XaineChaeson/tycho \u2014 Self-hosted orchestration control plane for native AI coding agents (Claude Code, Codex, Gemini, dsh)",
+      "url": "https://github.com/XaineChaeson/tycho",
+      "summary": "Self-hosted orchestration control plane for native AI coding agents (Claude Code, Codex, Gemini, dsh)",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 3
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "jburanen/Convoy \u2014 Orchestrate patching activity for Check Point firewalls and management servers",
+      "url": "https://github.com/jburanen/Convoy",
+      "summary": "Orchestrate patching activity for Check Point firewalls and management servers",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "code-yeongyu/oh-my-openagent \u2014 OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "summary": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 71530
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "dan-singer-aus/job-description-extractor \u2014 Turns a free-text job ad into validated, typed JSON across multiple LLM providers, with an eval harness to measure it. A",
+      "url": "https://github.com/dan-singer-aus/job-description-extractor",
+      "summary": "Turns a free-text job ad into validated, typed JSON across multiple LLM providers, with an eval harness to measure it. An exercise in prompt engineering and structured outputs.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "lgzarturo/codeconductor \u2014 CodeConductor is an AI-assisted software engineering framework designed to turn chaotic prompting into a reproducible en",
+      "url": "https://github.com/lgzarturo/codeconductor",
+      "summary": "CodeConductor is an AI-assisted software engineering framework designed to turn chaotic prompting into a reproducible engineering system.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "ARJ-CODEX/promptforge \u2014 An offline prompt-engineering workbench. Build prompt templates with variables, preview live, keep a library. Zero depen",
+      "url": "https://github.com/ARJ-CODEX/promptforge",
+      "summary": "An offline prompt-engineering workbench. Build prompt templates with variables, preview live, keep a library. Zero dependencies, no API key.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-16",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "agentskillspro/promptel \u2014 Declarative prompt engineering. Write once, run anywhere.",
+      "url": "https://github.com/agentskillspro/promptel",
+      "summary": "Declarative prompt engineering. Write once, run anywhere.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 1
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "brenoazvd/azvd-toolkit \u2014 Toolkit open source de skills para agentes de IA: orquestra\u00e7\u00e3o, prompt engineering, graph engineering e auto-aprendizado",
+      "url": "https://github.com/brenoazvd/azvd-toolkit",
+      "summary": "Toolkit open source de skills para agentes de IA: orquestra\u00e7\u00e3o, prompt engineering, graph engineering e auto-aprendizado.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "ram133/services \u2014 Ray Services \u2014 AI automation, agents, prompt engineering, and digital product systems. Live 1-on-1 sessions + productize",
+      "url": "https://github.com/ram133/services",
+      "summary": "Ray Services \u2014 AI automation, agents, prompt engineering, and digital product systems. Live 1-on-1 sessions + productized offerings.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "Kevinobote/From-Predictive-to-Generative-AI \u2014 A hands-on workshop demonstrating the paradigm shift from traditional Predictive AI to modern Generative AI through live",
+      "url": "https://github.com/Kevinobote/From-Predictive-to-Generative-AI",
+      "summary": "A hands-on workshop demonstrating the paradigm shift from traditional Predictive AI to modern Generative AI through live coding, prompt engineering, and multilingual AI experiences.  Presented at: UbuCon Africa 2026 (1 hr 45 min) Technical Level: Intermediate (mixed coding experience welcome) Platform: Google Colab, VS Code, or local Jupyter",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 2
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "mchelevangelista-afk/fiap-prompt-engineering-lab \u2014 ",
+      "url": "https://github.com/mchelevangelista-afk/fiap-prompt-engineering-lab",
+      "summary": "",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 0
+      }
+    },
+    {
+      "source": "github:search",
+      "kind": "method",
+      "vertical": "tools-agents",
+      "title": "husainalmualif/hussaini-production-studio \u2014 Comprehensive Hussaini audio production, poetic composition, Maqam and Tor architecture, AI studio prompt engineering (F",
+      "url": "https://github.com/husainalmualif/hussaini-production-studio",
+      "summary": "Comprehensive Hussaini audio production, poetic composition, Maqam and Tor architecture, AI studio prompt engineering (Flow Music, Suno, Udio), and DSP vocal montage engine.",
+      "is_primary_source": false,
+      "shipped_artifact": false,
+      "published_at": null,
+      "last_push_at": "2026-12-15",
+      "signals": {
+        "stars": 1
+      }
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+      "url": "https://arxiv.org/abs/2612.19084",
+      "summary": "arXiv:2612.19084v1 Announce Type: new \nAbstract: Equivariant neural networks encode how predictions must change when an input is transformed. Their implementations nevertheless differ in a more consequential respect: which geometric information they store, which interactions they permit, and which outputs they can recover. This survey develops a mathematical account of these choices, emphasizing three-dimensional geometry while connecting Euclidean point clouds to group signals and fields on manifolds. We organize the subject around feature representations, equivariant operators, and readout maps, and use this organization to relate invariant and scalar--vector networks, irreducible and Cartesian tensor networks, group convolutions, local frames, geometric algebras, and implicit directiona",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+      "url": "https://arxiv.org/abs/2612.19087",
+      "summary": "arXiv:2612.19087v1 Announce Type: new \nAbstract: We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fetch, and arithmetic yields the latency and cost-per-token curves of every serving regime; a critical batch size of about 300 S for a mixture-of-experts model of sparsity S; a context length beyond which decoding cannot be compute-bound at any batch size; and a memory-capacity limit that often binds first. We treat tensor, expert, and pipeline parallelism, showing that the training pipeline bubble vanishes in steady-state decode but reappears as latency and required concurrency. From the roofline",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+      "url": "https://arxiv.org/abs/2612.19091",
+      "summary": "arXiv:2612.19091v1 Announce Type: new \nAbstract: Context length remains a fundamental bottleneck for vision foundation models operating on high-resolution imagery. Current architectures rarely exceed 1M tokens, forcing practitioners to downsample inputs at the cost of fine-grained spatial information. This limitation is particularly acute in heliophysics, where satellite instruments record full-disk solar observations at native $4096 \\times 4096$ resolution across $13$ channels, and downsampling discards the small-scale magnetic structures and localized dynamics critical to understanding solar phenomena. In this work, we present the first vision foundation model for heliophysics trained at native 4K resolution on approximately $15$ years of multimodal solar data ($257$ TB) spanning eight e",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+      "url": "https://arxiv.org/abs/2612.19098",
+      "summary": "arXiv:2612.19098v1 Announce Type: new \nAbstract: Providers watermark the outputs of large language models partly so that a model distilled from those outputs inherits a detectable trace. We ask what happens when a student is distilled from several watermarked teachers, each holding an independent secret key: do the watermarks superpose, and can each still be detected? We give a model in which the question has a sharp answer. Independent keys never interfere: in the student, teacher $i$'s signal is its single-teacher signal scaled by the weight $\\alpha_i$ the student gives to teacher $i$. All $K$ watermarks therefore remain detectable, and the only cost is dilution, whose size depends on the watermark and on the student. (i) For red--green watermarks with bias $\\delta$ and a common base mod",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
+      "url": "https://arxiv.org/abs/2612.19174",
+      "summary": "arXiv:2612.19174v1 Announce Type: new \nAbstract: While molecular machine-learning research has devoted substantial attention to representations, architectures, and hyperparameter optimization, the impact of checkpoint selection is frequently underreported and has received limited direct study for molecular-modeling applications. In the present study, by analyzing 107,078 completed training trajectories for two low-data molecular machine learning case studies, we investigate, in several machine-learning models, the impact of checkpoint selection on generalization and hyperparameter selection. In the present study we demonstrate that i) checkpoint-selection strategies can strongly impact molecular machine-learning outcomes such as generalization and sensitivity to hyperparameter choices, and",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2612.19194",
+      "summary": "arXiv:2612.19194v1 Announce Type: new \nAbstract: Entropy collapse is the standard warning sign of lost exploration in reinforcement learning with verifiable rewards (RLVR). The theory that explains it, and the methods built to counter it, describe how a policy-gradient step reshapes the next-token distribution at a fixed state. The monitored entropy is averaged over the policy's own rollouts, so it also moves when the policy visits different states. We introduce the entropy ledger, an exact and directly measurable split of the monitored entropy change into a within-state term $W$ and a selection term $S$, each itemized by its source. Across eight training recipes and three models, the ledger yields three findings. (i) Early entropy collapse is selection: $S$ carries over 90% of the drop in",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+      "url": "https://arxiv.org/abs/2612.19202",
+      "summary": "arXiv:2612.19202v1 Announce Type: new \nAbstract: Zero-cost proxies rank untrained networks from a single forward/backward pass. But automatic proxy design has been studied primarily in vision. We introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark with 1{,}000 trained DS-CNN- and TC-ResNet-style architectures and three seeds per evaluation architecture. We report what is, to our knowledge, the first test-retest noise ceiling for a speech NAS resource ($\\rho=0.953$ \\ci{0.922}{0.972} on the TC-ResNet-style family). We ask how much in-domain ground truth is needed for automatic proxy specialization. Proxies evolved on vision only with genetic programming transfer weakly to the TC-ResNet-style family ($\\rho=0.46\\pm0.19$), while specialization with 50 speech models increases t",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+      "url": "https://arxiv.org/abs/2612.19204",
+      "summary": "arXiv:2612.19204v1 Announce Type: new \nAbstract: Speculative verification in sparse mixture-of-experts (MoE) language models activates an expanding union of distinct experts as the verification window grows, inflating device memory traffic. We introduce LuckySpec, a training-free verification framework with two modular components. First, CoPrune retains each token's top-$k_{\\min}$ routed core experts, reuses window core experts at zero marginal expert-weight fetch cost, and selects residual experts by aggregate normalized routing utility with weight-sum-preserving renormalization. Second, DriftGuard optionally relaxes draft acceptance using a bidirectional protected-vocabulary mask and an $O(1)$-memory bounded leaky-integrator ledger of clipped log-probability deficits. On a single RTX PRO",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+      "url": "https://arxiv.org/abs/2612.19209",
+      "summary": "arXiv:2612.19209v1 Announce Type: new \nAbstract: Deploying LLM agents in evolving workflows relies on recursive self-improvement (RSI) of the agent harness---iteratively revising skill files (SKILL.md) and Python wrappers against a small operational suite ($D_{\\mathrm{ev}}$) around frozen weights. While harness updates improve $D_{\\mathrm{ev}}$, deployed agents frequently degrade under out-of-distribution traffic ($D_{\\mathrm{ood}}$). Existing regularizers pair task-ID denylists with token-cost penalties, missing paraphrased entity/PII leaks while favoring verification-omitting heuristics that cut token usage. We show harness overfitting spans two regimes: (i) information-inefficient memorization (instance literals, narrow patches, branch bloat, high-churn edits), and (ii) information-comp",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
+      "url": "https://arxiv.org/abs/2612.19212",
+      "summary": "arXiv:2612.19212v1 Announce Type: new \nAbstract: In repeated-measurement data, each subject contributes many trials or windows, so a model evaluated with a record-wise split can score well by recognizing the subject instead of solving the task. Subject-disjoint evaluation avoids this, but it cannot say whether an existing record-wise result is evidence. We show that a record-wise protocol admits a classifier of accuracy at least $\\tilde\\rho\\kappa$, where $\\tilde\\rho$ is subject re-identifiability and $\\kappa$ is the share of records whose label equals their subject's modal training label. Both factors are estimated from the data before the target model is trained, and the classifier that attains the bound is identity prediction followed by a training-label lookup. On two gait datasets, thi",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits",
+      "url": "https://arxiv.org/abs/2612.19213",
+      "summary": "arXiv:2612.19213v1 Announce Type: new \nAbstract: Auditing whether frontier language models alter behavior under user-identity metadata (\"user awareness\") via sequential API batches with a small per-batch anonymous control creates a statistical trap: a 100-item control is simultaneously too small to detect moderate batch drift and too noisy to subtract it cleanly. Re-analyzing all public artifacts from the 2026 Transluce benchmark, we reproduce all 52 headline aggregates and confirm that primary AI-researcher shifts hold -- a 1.34 percentage-point confidence drop across 70 researchers on Claude Sonnet 5 (persisting without chain-of-thought and under anonymous differencing) and nominally stricter grading on Claude Sonnet 4.6. Yet three identification limits bound finer claims. Within-cell re",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
+      "url": "https://arxiv.org/abs/2612.19214",
+      "summary": "arXiv:2612.19214v1 Announce Type: new \nAbstract: Cold forging simulation relies on nonlinear FEM to capture large plastic deformations and high contact pressures, but adaptive remeshing breaks the node correspondence that standard sequence models require. We address this by projecting FEM output at every timestep onto a fixed 512 x 512 Eulerian grid via Delaunay triangulation with adaptive alpha-shape filtering and exact barycentric interpolation, converting each remeshed simulation into a temporally consistent spatial sequence.\n  On this representation, we train two independent Transolver-based models on cold forging trajectories generated in ANSYS: a node-type model that predicts the binary metal/air activity mask, and a stress model that predicts the equivalent von Mises stress field. W",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving",
+      "url": "https://arxiv.org/abs/2612.19216",
+      "summary": "arXiv:2612.19216v1 Announce Type: new \nAbstract: We present \\texttt{EA-ChebyKANConv}, a local convolutional layer that improves \\texttt{ChebyKAN} by representing the univariate transformations associated with the components of a neighbourhood by finite expansions in Chebyshev polynomials of the first kind. Each component is normalised by a learnable shift and scale, then projected onto the polynomial basis; the contributions are aggregated by means of trainable coefficients. We establish the tensor formulation of the layer and analyse its additive structure, its parameter cost and its main numerical properties, showing how this parameterisation improves image classification performance while reducing the parameter cost compared with the dense \\texttt{ChebyKAN} baseline (see subsubsection~\\",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery",
+      "url": "https://arxiv.org/abs/2612.19223",
+      "summary": "arXiv:2612.19223v1 Announce Type: new \nAbstract: Surrogate models have emerged as a promising approach to improve the computational efficiency in design-technology co-optimization (DTCO). However, the reliability of surrogate models and the impact of unavoidable surrogate errors on cross-level optimizations haven't been well addressed. To tackle these challenges, this paper proposes a unified DTCO framework for 2 nm GAAFETs, integrating a GNN-based TCAD surrogate model, conformal prediction (CP), and sparse-data-based recovery. The proposed surrogate model predicts I-V/C-V characteristics and electrostatic potential distributions, achieving an approximately 3,300x speedup over conventional TCAD simulations. A tailored CP method, termed Conformal Generalized Emulation Regression (CGER), pro",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
+      "url": "https://arxiv.org/abs/2612.19224",
+      "summary": "arXiv:2612.19224v1 Announce Type: new \nAbstract: Hierarchical world models plan from pixels by searching for action sequences whose predicted outcome matches a goal. Every plan grows forward from the current state, so when the direct route is blocked the most promising candidates all lead into the obstacle. We introduce FoBA, a planner for frozen hierarchical JEPA models that pairs learned forward proposals with a backward module. The module generates backward anchors, candidate plan endings conditioned on the goal that are spliced onto forward prefixes, and a reachability head that rejects splices moving away from the goal and ranks all candidates with a penalty calibrated to its held-out error. Without fine-tuning the world model, FoBA beats every released LeWM, H-JEPA and HWM model with",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction",
+      "url": "https://arxiv.org/abs/2612.19225",
+      "summary": "arXiv:2612.19225v1 Announce Type: new \nAbstract: Existing transferable adversarial attacks mainly refine optimization trajectories, input transformations, or surrogate models, yet rarely examine how each single-step attack gradient itself is constructed. However, the instantaneous cross entropy gradient conflates multiple competing class boundaries and can inherit representation biases specific to the surrogate, causing optimization to favor directions that are locally effective yet poorly transferable across unseen models. We propose Evidence-Augmented Gradient Construction (EAGC), a training-free and plug-compatible framework that reconstructs each attack update using complementary classifier boundary and self-supervised semantic evidence. At each iteration, EAGC first extracts a locally",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "TRACE: LLM-Orchestrated Bayesian Optimization for Analog Circuit Sizing",
+      "url": "https://arxiv.org/abs/2612.19229",
+      "summary": "arXiv:2612.19229v1 Announce Type: new \nAbstract: An analog circuit sizing task must reconcile competing specifications across testbenches and process, voltage, and temperature corners through costly circuit simulations. Bayesian optimization (BO) reuses these evaluations to guide sampling, but a stalled loss curve alone does not identify the circuit-level cause or the intervention it calls for. We introduce TRACE, an LLM-orchestrated framework that composes the sizing workflow online as simulation evidence accumulates. At each decision point, TRACE refreshes six diagnostic views of the committed results, reads them alongside device roles and circuit topology, and decides whether, when, and at what scope to act: continue BO, refine a local candidate, explore an unsampled region, or revise t",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+      "url": "https://arxiv.org/abs/2612.19230",
+      "summary": "arXiv:2612.19230v1 Announce Type: new \nAbstract: We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition models with 2B and 0.5B parameters, supporting\n  14 languages and released under the Apache 2.0 license. The 2B model ranks first among open models (third overall) on the Open ASR\n  Leaderboard and also leads on the Far-field ASR Leaderboard. Both models produce high-precision, robust word-level timestamps from the\n  same forward pass as the transcription by upsampling the encoder's frame output from an 80 ms resolution to a 10 ms resolution. Our\n  timestamp prediction method also enables the encoder to operate as a standalone forced aligner. The model family tops the ranked\n  FA-Bench leaderboard in both timestamping its own transcriptions and forced align",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "RedTideBench: How Far Beyond Persistence and Climatology Can Learned Models Go?",
+      "url": "https://arxiv.org/abs/2612.19231",
+      "summary": "arXiv:2612.19231v1 Announce Type: new \nAbstract: Forecasting harmful algal blooms (HABs) requires not only predicting the evolution of existing blooms but also anticipating when and where new blooms will emerge. However, it remains unclear how much predictive skill modern spatiotemporal models can achieve beyond simple persistence and climatological patterns. To systematically investigate this challenge, we introduce RedTideBench, a multi-source benchmark for weekly Karenia brevis bloom forecasting on the West Florida Shelf. RedTideBench aligns 870 weeks of 1-km bloom maps with 23 input channels from 10 data sources and establishes unified evaluation protocols for two complementary tasks: forecasting active blooms and anticipating bloom emergence under bloom-free conditions. These tasks pr",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.LG",
+      "kind": "research",
+      "vertical": "claims-risks",
+      "title": "CRARL: Certified, Reliability-Aware Amortised Optimisation of Airfoil Shapes",
+      "url": "https://arxiv.org/abs/2612.19232",
+      "summary": "arXiv:2612.19232v1 Announce Type: new \nAbstract: Surrogate-driven shape optimisation has been widely used to improve airfoil performance, replacing costly flow analyses with fast predictions across many operating conditions. However, three difficulties limit how far its results can be trusted: (i) conventional airfoil parameterisations can yield self-intersecting shapes, (ii) the optimiser may exploit surrogate errors or move into regions where the surrogate's training labels are unreliable, and (iii) the final design is returned without a quantitative statement of its reliability. These motivate four requirements: valid geometry, plausible designs, uncertainty-aware prediction and a reliability guarantee. We propose CRARL (Certified, Reliability-Aware, Amortised, Risk-averse Learning), wh",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "url": "https://arxiv.org/abs/2612.19047",
+      "summary": "arXiv:2612.19047v1 Announce Type: new \nAbstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-model families) from the Open LLM Leaderboard v2, we show this assumption fails dramatically: benchmark pairs correlating at rho_S > 0.73 show near-zero or reversed ranking agreement among top-performing models, with conditional Spearman reductions of up to 97% findings that hold after cluster-robust inference at the base-model-family level (>=96% bootstrap stability for two of three headline pairs, Delta BIC CIs entirely above zero). The mechanism is non-Gaussian dependence structure: 47% of ben",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "HOJO-ASR Technical Report",
+      "url": "https://arxiv.org/abs/2612.19049",
+      "summary": "arXiv:2612.19049v1 Announce Type: new \nAbstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recognition models comprising Hojo-ASR-V1 for English-centric scenarios and HojoASR-Multi-V1 for multilingual scenarios covering 10 foreign languages and 10 Chinese dialects. Built on the Qwen3-4B large language model, Hojo-ASR adopts a Speech-Encoder + Conformer-Adapter + LLM architecture that couples fine-grained acoustic feature extraction with long-range semantic modeling. We design a six-stage modular training pipeline and introduce Group Relative Policy Optimization (GRPO) based reinforcement learning for targeted",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+      "url": "https://arxiv.org/abs/2612.19050",
+      "summary": "arXiv:2612.19050v1 Announce Type: new \nAbstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separately. Using a causal phone translator as a controlled probe, we sweep 21 lookahead budgets from 0 to 640 ms with every other factor held fixed, and report five results. First, phone error rate falls smoothly at -0.045 PER per doubling (R^2 = 0.98) with no locatable knee: a piecewise fit is preferred under every axis treatment, yet the breakpoint moves between 40 and 180 ms and the narrowest bootstrap interval spans 2.6 octaves. We instead identify saturation onset near 340 ms against a repeatability floor measured",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Source inversion: finding sources through internal language-model representations",
+      "url": "https://arxiv.org/abs/2612.19088",
+      "summary": "arXiv:2612.19088v1 Announce Type: new \nAbstract: When language models are used to predict continuations of a provided prompt, there is no natural mechanism to reference their training data directly in a response. Previous studies found that models are often capable of regenerating text from pre-training data almost verbatim when given a partial prompt, supporting the view that substantial source-specific information is retained in their weights. This finding correlates with a view of language models as building lossy compressions of their training data. We start with a simple question: if the weights encode information about training data, can we use them to identify sources? Concretely, we study how to use a model's internal representations or hidden states to recover training data source",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "url": "https://arxiv.org/abs/2612.19103",
+      "summary": "arXiv:2612.19103v1 Announce Type: new \nAbstract: TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic attachment, gender agreement, and positional orthography make even the surface string costly to form, while 1-5 LLM-judge rubrics hit a ceiling on short synthetic stories. We train five Arabic Transformer language models from scratch across a 40x parameter range (0.74M to 29.89M) on a fixed 76.8M-token budget (six epochs over 50,003 synthetic Modern Standard Arabic stories), retrain all five models from a second random seed, and compare against a token-level 5-gram baseline and a high-learning-rate ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
+      "url": "https://arxiv.org/abs/2612.19185",
+      "summary": "arXiv:2612.19185v1 Announce Type: new \nAbstract: Existing Indic benchmarks primarily evaluate language understanding and general knowledge, with limited attention to the literature and culture of individual languages. This study evaluated five large language models (LLMs) under closed-book conditions on 745 questions from five UGC-NET Punjabi examinations conducted between 2023 and 2026, using the official answer keys for automated scoring. Claude achieved the highest accuracy in every examination, alone or jointly, in every unit of the UGC Punjabi syllabus. The ranking remained stable across examinations, and all five models exceeded the unreserved Junior Research Fellowship (JRF) cutoff each time. Performance diverged sharply by content: accuracy was 84-93% on Punjabi linguistics and rea",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+      "url": "https://arxiv.org/abs/2612.19281",
+      "summary": "arXiv:2612.19281v1 Announce Type: new \nAbstract: Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years. Many published papers utilize existing collections of forbidden queries and evaluation methods for benchmarking new attacks and provide success rates or similar scores. In this work, we examine the jailbreaking literature, focusing on the evaluation part of the studies and revealing several drawbacks. We observe that the popular datasets used in most of the studies suffer from serious limitations such as poor lexical and stylistic diversity, distorted semantic structure of the adversary queries, and non-optimal organization of those queries into violat",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Decodable Semantics, Divergent Decisions: Plural Homogeneity in Language Models",
+      "url": "https://arxiv.org/abs/2612.19300",
+      "summary": "arXiv:2612.19300v1 Announce Type: new \nAbstract: Evaluating language models through their judgments of natural-language statements often assumes that an incorrect answer indicates a failure of semantic competence. Such errors may instead reflect difficulties in recovering facts, recognizing constructions, or producing the requested response. We examine this problem through plural homogeneity, a phenomenon in which both an affirmative plural definite such as \"The trucks are blue\" and its negation sound neither completely true nor completely false in a mixed group, unlike matched explicit-quantifier statements that retain Boolean truth values. Because binary formats rule out this truth-status gap while adding a third label invites indiscriminate overuse, reliable assessment requires holding ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.19303",
+      "summary": "arXiv:2612.19303v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personality, dark traits, cognitive ability, psychopathology, memory, drives and emotion have each been studied, no existing work integrates them into one model of a person. We then propose such a model, the \\emph{parametric human}. A persona is a vector of stable traits (the six HEXACO domains, the Dark Tetr",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
+      "url": "https://arxiv.org/abs/2612.19378",
+      "summary": "arXiv:2612.19378v1 Announce Type: new \nAbstract: Learning analytics often relies on qualitative coding to identify, scale, and interpret constructs in data. Prior work has shown that disagreement between two large language model agents indicates ambiguity in a codebook. We extend that line of research in three ways. First, we test the result on a second dataset from a different tutoring setting, with Qwen 2.5 (7B) and Llama 3.1 (8B) as the two agents. Again, codes with lower human inter-rater reliability were the ones on which the two agents disagreed most. Second, we undertake a novel study of codebook complexity in relation to agent disagreement. We find that agents disagreed more on codes whose definitions describe more than one indicator. Third, we test whether an agent, Qwen 2.5 (14B)",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "On the Similarity of Occupations",
+      "url": "https://arxiv.org/abs/2612.19405",
+      "summary": "arXiv:2612.19405v1 Announce Type: new \nAbstract: How can we measure the similarity of two occupations? This question is relevant for a wide range of applications in vocational education and training (VET) and labor-market research. Methods for the automatic classification of job titles, the extraction of occupations from textual documents, or the analysis of vocational terminology all require a similarity metric in the background; they must be able to robustly determine whether two occupational expressions refer to closely related occupations or not.\n  In this paper, we propose an approach for measuring the similarity of occupations, taking into account two complementary types of similarity: lexical and semantic similarity. Lexical similarity captures how similar two occupational titles ar",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "To Be or Not To Be: Mutually Exclusive Features in Language Models",
+      "url": "https://arxiv.org/abs/2612.19410",
+      "summary": "arXiv:2612.19410v1 Announce Type: new \nAbstract: Sparse autoencoders have become a widespread tool for discovering interpretable and causally relevant features in language models. Standard practice treats these features in isolation, leaving the structure of their relationships unexplored. We study these relationships through feature co-activation graphs, focusing on a particular suppressive relationship that we call mutual exclusivity: features that occur in similar contexts but not together. Across a wide range of models varying in size, we consistently find that mutually exclusive (ME) features form interpretable groups whose members represent alternative values of a common semantic type, such as pronouns, compass directions, and languages, to name a few. These groups exhibit consistent",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Coherent Parallel Drafting for Speculative Decoding in Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.19421",
+      "summary": "arXiv:2612.19421v1 Announce Type: new \nAbstract: Recurrent parallel drafting leverages the multi-token predictive capabilities of looped language models, yet its effectiveness deteriorates substantially under stochastic sampling. We identify refinement--sampling mismatch as a structural source of this inefficiency, whereby independently sampled drafts may diverge from the trajectory along which recurrent computation has accumulated. Our analysis reveals trajectory coherence as a critical link between predictive fidelity and decoding efficiency. Motivated by this insight, we introduce \\textbf{C}oherent \\textbf{P}arallel \\textbf{D}rafting (\\textbf{CPD}), which integrates coupled stochastic refinement into the native latent computation of looped models. We establish lossless decoding with sta",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences",
+      "url": "https://arxiv.org/abs/2612.19448",
+      "summary": "arXiv:2612.19448v1 Announce Type: new \nAbstract: Harm classifiers are machine learning models used to detect harmful text. Their downstream uses include moderating content on online platforms, selecting the most effective alignment interventions for deployed models, and eliciting preferences for model alignment. Prior work has established that popular harm classifiers disagree substantially, but little is known about how these differences affect downstream outcomes. We investigate how differences between 10 harm classifiers propagate across these three applications and find uneven effects. In content moderation, some pairs of harm classifiers assign opposite labels to a majority of texts, and in intervention selection, five of six alignment interventions appear to perform best according to",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Mind and Moral Status Attribution in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.19509",
+      "summary": "arXiv:2612.19509v1 Announce Type: new \nAbstract: Mind attribution--ascribing capacities such as consciousness, emotion, and agency to an entity--shapes human moral judgment. As LLMs increasingly mediate consequential decisions, their \"folk psychology\" of mind matters if, as in humans, it informs their moral judgments. Across four experiments with 34 instruction-tuned LLMs, we investigate the structure of mind attribution, its representational basis, and its causal relationship to moral-status judgment. In Experiment 1, adapting Gray, Gray, and Wegner's (2007) mind-perception survey, we show that LLMs inherit the relational map of human mind perception, with a bias toward Agency over Experience. In Experiment 2, representational similarity analysis of hidden states elicited by the non-evalu",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Martelo-1: A Small Decision Model for Brazilian Portuguese",
+      "url": "https://arxiv.org/abs/2612.19516",
+      "summary": "arXiv:2612.19516v1 Announce Type: new \nAbstract: Decision models provide an alternative to generative language models for tasks whose answers come from a fixed set of options. Their ability to perform new tasks without task-specific fine-tuning makes them particularly appealing for languages such as Brazilian Portuguese, where labelled resources are less abundant than in English. However, their zero-shot performance and competitiveness against task-specific classifiers remain underexplored in these settings. We introduce Martelo-1, an open 4.2B-parameter decision model for Brazilian Portuguese that scores options directly from next-token probabilities. We fine-tune S5-nano on 214,778 examples using programmatic labels, teacher model predictions, and human annotations. Across 11 Portuguese ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing",
+      "url": "https://arxiv.org/abs/2612.19552",
+      "summary": "arXiv:2612.19552v1 Announce Type: new \nAbstract: Motivational Interviewing (MI) is an evidence-based counseling approach in which client response patterns through Change Talk (CT), Sustain Talk (ST) and Neutral Talk (NT) reflect the important indicators of the therapeutic session. While prior work has largely focused on utterance-level behavioral coding, session-level CT/ST/NT identification remains underexplored due to the complexity in interpreting ambivalence, therapist influence and behavioral shifts across full MI sessions. This paper introduces \\textbf{AnnoMI-STaR}, a session-level expert-annotated MI dataset derived from AnnoMI, containing original MI sessions and corresponding LLM-generated MI sessions, all annotated for CT/ST/NT using a Motivational Interviewing Treatment Integrit",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "SYNERGY: Post-Hoc LLM-Generated Text Detection via Syntactic Embedding and Relational Geometry",
+      "url": "https://arxiv.org/abs/2612.19586",
+      "summary": "arXiv:2612.19586v1 Announce Type: new \nAbstract: As large language models (LLMs) generate increasingly fluent and human-like text, LLM-generated text detection has become essential for preserving academic integrity, combating misinformation, and ensuring content provenance. Existing detectors face fundamental limitations: many rely on computationally expensive rewriting, require costly model training, or summarize entire documents into coarse representations that overlook fine-grained linguistic structure. We argue that the key distinction between human and machine writing lies not only in \\emph{what} is written but also in \\emph{how} grammatical relationships are internally represented by language models. Based on this, we propose {\\sc Synergy}, a post-hoc LLM-generated text detection fra",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work",
+      "url": "https://arxiv.org/abs/2612.19590",
+      "summary": "arXiv:2612.19590v1 Announce Type: new \nAbstract: Predicting remaining human work is essential for planning and resource allocation, yet remains underexplored in AI evaluation. Existing benchmarks primarily assess task execution or prediction accuracy, without distinguishing numerical estimates from task-specific forecasting skill and evidence use. We introduce EFFORT-Bench, a benchmark for information-conditional human-effort forecasting, built from 39,522 legal matters, 2.58 million timecard entries, and 3.11 million recorded team person-hours. Combining longitudinal records and narratives with six information states and controlled evidence perturbations, EFFORT-Bench evaluates forecasting accuracy, instance-specific discrimination, evidence grounding, and uncertainty reliability. Evaluat",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CL",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus",
+      "url": "https://arxiv.org/abs/2612.19608",
+      "summary": "arXiv:2612.19608v1 Announce Type: new \nAbstract: We present N3-266B-Base, a pre-trained mixture-of-experts (MoE) model with 266B total and 13B active parameters, trained from scratch on 15.8T tokens in two months. Human supervision of pre-training data has so far been limited to filters and spot checks. We instead build it into the pipelines that produce the data: researchers define explicit quality standards for each family of pipelines, and agents test every pipeline against these standards and rebuild it wherever it fails. We apply these pipelines across all 4,000+ datasets in our corpus.\n  We systematically evaluate N3-266B-Base using prompted evaluation under both few-shot and zero-shot protocols, the same tiny-SFT applied to every base model, and log perplexity, alongside benchmark t",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration",
+      "url": "https://arxiv.org/abs/2612.19124",
+      "summary": "arXiv:2612.19124v1 Announce Type: new \nAbstract: Despite the remarkable progress in arbitrary image style transfer (AST), transferring high-level style attributes, such as compositional layout, decorative motifs, and overall mood and atmosphere, in artistic settings remains challenging. Inspired by the human painting process, we introduce AgenticST, a novel agentic framework targeting complex, professional-grade scenarios that recasts style transfer as a multi-stage, LLM-orchestrated workflow that analyzes, plans, executes, and critiques. Leveraging multi-modal large language models and dynamic multi-agent collaboration, AgenticST comprises: (1) a task-aware agent with extensible rule injection to accommodate user-specific constraints and a broader spectrum of stylistic objectives; (2) an ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "UC-DiffuMambaNet: a diffusion-aware Mamba--attention network for Mayo endoscopic severity grading in ulcerative colitis",
+      "url": "https://arxiv.org/abs/2612.19125",
+      "summary": "arXiv:2612.19125v1 Announce Type: new \nAbstract: Reliable Mayo endoscopic severity grading is important for treatment selection and mucosal-healing assessment in ulcerative colitis (UC). However, automated grading is difficult because inflammatory signs are fine-grained, spatially diffuse, and ordinal. We propose a diffusion-aware Mamba-attention network for UC severity grading, called UC-DiffuMambaNet. UC-DiffuMambaNet contains three novel modules: (1) the Severity Mamba Mixer (SMM), which first enhances lesion-relevant tokens. It then uses dual-time-constant selective state-space modeling to preserve local lesion texture and carry attenuated inflammatory evidence across weak or discontinuous mucosal regions; (2) the Medical Window Attention (MWA), which further combines local window deta",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Solar Radio Burst Detection Based on Multi-Prototype Guided Semi-Supervised DETR",
+      "url": "https://arxiv.org/abs/2612.19127",
+      "summary": "arXiv:2612.19127v1 Announce Type: new \nAbstract: Real-time detection of solar radio bursts (SRBs) is essential for solar physics research and space weather warning. Labeling spectra from solar radio spectrometers requires domain expertise in astronomy, as burst events exhibit large scale variations, weak signatures, complex noise, and a long-tailed distribution. Current fully supervised models require extensive manual annotation. Semi-supervised models require only limited annotations and are more suitable for this application. But existing semi-supervised object detection (SSOD) frameworks for SRB detection still exhibit insufficient detection accuracy and unstable training.In this paper, we propose a multi-prototype-guided SSOD transformer for SRB detection (Multi-Prototype Guided Semi-S",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Image Detail Lets Models Read What a Table Would Say",
+      "url": "https://arxiv.org/abs/2612.19129",
+      "summary": "arXiv:2612.19129v1 Announce Type: new \nAbstract: A vision-language model can be presented with either a higher quality image or a reasoning prompt when answering a chart-related question. Both increase the computational cost of inference, so it is important to understand whether the reasoning can overcome any loss in detail. Usually a higher quality image will increase the number of visual tokens, and reasoning prompts change the input, so the two effects are mixed. We therefore use blurred images to keep the number of visual tokens constant, pair each reasoning procedure with its own prompt that generates no text and score every answer with the same yes/no scorer. On three open models (Qwen3-VL-8B, InternVL3.5-8B and Gemma 3 12B) and two chart benchmarks (PlotQA and ChartBench), detail wa",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Watching More or Saying Less? Auditing a Counterfactual Reward for Video-Language RL",
+      "url": "https://arxiv.org/abs/2612.19131",
+      "summary": "arXiv:2612.19131v1 Announce Type: new \nAbstract: A video-language model trained with reinforcement learning can raise its reward without using the video. A natural remedy is to subtract what an answer would have scored anyway. We test one such reward, the F1 of a list of claims minus the mean F1 that the same claims get at random times, on another clip, and with the two players swapped. We train Qwen2.5-VL-3B on synthetic Overcooked games and test it on human games, with five seeds and plain F1 as the control. At first sight the reward works. The swapped-player score falls by 0.038 on human games (p=0.01 over seeds), while F1 does not differ significantly. However, the model also writes about one claim fewer per clip. When we cut both models to the same number of claims, between 47% and 72",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
+      "url": "https://arxiv.org/abs/2612.19132",
+      "summary": "arXiv:2612.19132v1 Announce Type: new \nAbstract: Diffusion-based models have demonstrated strong generative capacity for portrait animation, yet their substantial computational overhead hinders deployment in real-time, interactive avatar systems. We introduce LightningHead, a lightweight, audio-driven portrait animation framework that supports real-time, one-shot, and arbitrarily long talking-head generation on consumer-grade GPUs. Given a single reference image, LightningHead enables full-duplex interaction, yielding expressive facial dynamics during speech and natural, responsive behaviors during listening. We first train a motion-appearance warping model that separates avatar videos into appearance features and motion latents. A KL-regularized motion encoder extracts motion latents on a",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Physiologically Guided Assessment of Left Ventricular Function and Measurement Reliability in Echocardiography",
+      "url": "https://arxiv.org/abs/2612.19134",
+      "summary": "arXiv:2612.19134v1 Announce Type: new \nAbstract: \\textbf{Background:} Echocardiographic estimation of left ventricular ejection fraction (LVEF) depends on identifying cardiac phases and integrating information across repeated beats. Fixed-length video analysis may overlook beat-to-beat variability and variation in image quality, potentially affecting the reliability of automated measurements.\n  \\textbf{Methods:} We present EchoCycle, a physiologically guided framework for analyzing long echocardiographic recordings. A soft cardiac-phase tokenizer identifies candidate cardiac cycles and aligns their temporal coordinates. Hierarchical state-space encoders summarize myocardial motion within individual cycles and integrate information across cycles. A quality-aware aggregation mechanism and a ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient",
+      "url": "https://arxiv.org/abs/2612.19135",
+      "summary": "arXiv:2612.19135v1 Announce Type: new \nAbstract: Surgical knowledge work is visual and sequential. A surgeon reads anatomy from cross-sectional imaging, endoscopy, angiography and operative video; decides whether and how to operate; recognizes what is in the operative field; and manages the course that follows. Benchmarks for medical language and vision-language models test isolated questions, mostly text or single radiology and pathology images, and do not follow a patient through an operation. We introduce SurgBoardBench, 60 surgical cases across 12 specialties, each adapted from a published, consented, open-access case report and presented as four linked stages: diagnosis, operative decision, intraoperative recognition and postoperative management. The 240 stages carry 276 clinical view",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Same Glass, Different Risk: Scanner Shift Destabilises Foundation-Model Survival Risk Groups",
+      "url": "https://arxiv.org/abs/2612.19138",
+      "summary": "arXiv:2612.19138v1 Announce Type: new \nAbstract: A patient's prognostic risk group should not depend on which scanner digitised their slide. Scanner robustness of pathology foundation models (FMs) is gauged by discrimination or scanner predictability, not by whether a patient's risk group changes. We study HPV-associated oropharyngeal cancer slides digitised on three scanners (n=303) and an external cohort scanned on two (n=243). Agreement is Cohen's $\\kappa$ between a patient's risk groups on two scans of the same slide, at a cutoff fixed on the training scanner. Across thirteen FMs, rescanning silently moves patients across the cutoff, dropping agreement to chance for some FMs with attention-based pooling ($\\kappa$=0.00), while the median C-index changes by at most 0.01. An outcome-free,",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "GUI-TELL: Explaining Actions from GUI Interaction Logs",
+      "url": "https://arxiv.org/abs/2612.19140",
+      "summary": "arXiv:2612.19140v1 Announce Type: new \nAbstract: Graphical user interface (GUI) interaction logs record screenshots and actions but often lack descriptions of what each action targets and does. Recovering these descriptions at low cost can support agent training and user behavior analysis. Existing methods use external element boxes or screenshots before and after an action to help general vision-language models (VLMs) identify its target. However, element boxes may fail to match the complete functional unit receiving the action. These auxiliary inputs are not always available, and their acquisition and processing incur overhead in addition to large-model inference costs. We introduce ActionScope, the smallest complete user interface (UI) region receiving an action, and use it to train GUI",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "CLASP: Codebook-Locality-Aware Salience Pruning of Visual Tokens for Medical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.19141",
+      "summary": "arXiv:2612.19141v1 Announce Type: new \nAbstract: Medical vision-language models (VLMs) are expensive to deploy because hundreds of visual tokens dominate prefill computation, and pruning those tokens is the most direct remedy. Existing pruners, however, are validated by answer accuracy alone, which in a clinical setting is a weak guarantee: a compressed model can keep answering correctly after the region a clinician would actually read has been discarded. Encoder-side selectors that depend only on a frozen vision encoder are invariant to medical adaptation. When medical and general-domain VLMs share the same encoder, these selectors return identical selections. We propose CLASP (Codebook-Locality-Aware Salience Pruning), a training-free selector that instead reads the multimodal projector,",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Omni Referring Expression Segmentation for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.19142",
+      "summary": "arXiv:2612.19142v1 Announce Type: new \nAbstract: Referring expression segmentation has shown promise as a unified interface for diverse Earth observation tasks. Yet this unification has primarily expanded task coverage, while target specification remains predominantly text-based. This leaves a gap between model capability and natural user interaction. Users may specify a target through text, speech, or a visual example, alone or in combination. To accommodate diverse forms of user input, we study omni referring expression segmentation, where a single model supports text, speech, and visual references in all seven non-empty combinations. We start with data and modeling perspectives. On the data side, we construct OmniRSeg-70K by extending existing image-text-mask annotations with speech and",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "ScopeGuard: Defending Vision-Language Models against Video Jailbreaks via Temporal Scoping",
+      "url": "https://arxiv.org/abs/2612.19143",
+      "summary": "arXiv:2612.19143v1 Announce Type: new \nAbstract: Advances in video understanding broaden the applications of vision-language models (VLMs), but also expose them to jailbreak attacks through video inputs. Existing multimodal defenses face two challenges in videos. Attackers can hide a harmful request in a brief segment and use the surrounding video context to obscure it, while indiscriminate checks of local segments can lead to unnecessary refusals of legitimate requests. We observe that the visual contributions carried by attention change between query processing and response preparation, and that these changes tend to concentrate in the segments that convey the user's intended task. Based on this observation, we propose ScopeGuard, which uses contribution changes to extract variable-lengt",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Within Budget: Embedded mmWave Human Pose Estimation",
+      "url": "https://arxiv.org/abs/2612.19145",
+      "summary": "arXiv:2612.19145v1 Announce Type: new \nAbstract: Millimeter-wave (mmWave) radar is increasingly used for human pose estimation (HPE) because it operates in poor lighting and captures less identifiable information than cameras. However, existing models target GPU- and CPU-based workstations that consume several tens of watts and cost hundreds of dollars. Moving HPE to microcontrollers (MCUs) would reduce cost and power consumption, enabling battery-powered deployment and keeping sensor data on-device. The key challenge is fitting the complete pipeline within MCU memory budgets. Existing models can exceed MCU flash capacity by $100\\times$ and contain operators unsupported by embedded runtimes. We present mMCUPose, to our knowledge the first fully embedded mmWave HPE system, running preproces",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Acquisition-Consistent Evidence Assessment for Local Findings in Sparse-View Computed Tomography",
+      "url": "https://arxiv.org/abs/2612.19146",
+      "summary": "arXiv:2612.19146v1 Announce Type: new \nAbstract: \\textbf{Background:} Sparse-view computed tomography (CT) can introduce spatially structured artifacts that resemble small focal abnormalities. A high-confidence image-based prediction is therefore insufficient to establish that the evidence underlying a candidate finding is stable under changes in angular sampling.\n  \\textbf{Methods:} We develop ViewGuard, a lightweight evidence assessment framework that combines reconstruction from all acquired angles with two reconstructions from complementary interleaved angular subsets. A shared regional classifier estimates evidence within each subset, and a validation-fitted fusion model combines the full-acquisition score, subset mean, and disagreement. A separate review-priority score evaluates whet",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Generalized Multimodal Industrial Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.19150",
+      "summary": "arXiv:2612.19150v1 Announce Type: new \nAbstract: Multimodal industrial anomaly detection (MIAD) aims to detect and localize subtle defects from sensor inputs (e.g., RGB images (R), point clouds (P)), and/or text descriptions (T). Despite great advances, a couple of limitations remain: (1) Separate investigation of individual problem settings (e.g., distinct inputs), leading to minimal knowledge transfer and sharing of technical insights in between. (2) Limited study of generalizable detectors able to tackle varying settings all together. In response, we put forward the \\textit{generalized MIAD} task, a unified perspective characterized by (1) maximizing the joint use of whatever data are available for model training; (2) maximizing the usability and harnessing of such a trained model acros",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "Is One Direction Enough? Visual Embedding Rankability for Image Quality Assessment",
+      "url": "https://arxiv.org/abs/2612.19151",
+      "summary": "arXiv:2612.19151v1 Announce Type: new \nAbstract: Image quality assessment (IQA) models are evaluated by how well their predicted scores correlate with human mean opinion scores (MOS). This evaluation does not quantify the extent to which their hidden representations are ordered by quality scores. We estimate a single linear direction in frozen IQA representations, the rank-axis, and measure how well the projections of images onto it are ordered by quality scores (rankability). We further propose the Rank-Axis Isometry Score (RAIS) for spacing along the axis, and quality-embedding alignment (QEA) measures for the native feature geometry. Across nine IQA models, three layer depths and eight benchmarks, a rank-axis outperforms the model's own fine-tuned head in 52 of 70 encoder-dataset pairs ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "DCDformer: All-in-One Weather Restoration with Cross-Scale Linear Log-Normal Attention",
+      "url": "https://arxiv.org/abs/2612.19152",
+      "summary": "arXiv:2612.19152v1 Announce Type: new \nAbstract: All-in-One weather image restoration aims to recover images degraded by diverse adverse weather conditions. Many unified methods rely on a global conditioning signal, which can be suboptimal when degradations vary spatially within an image. We propose a degradation-conditioned dyadic Transformer (DCDformer) that performs region-aware processing via two complementary streams. The alignment-centric stream adopts deformable attention to capture locally structured degradations. The cross-scale stream introduces Cross-Scale Linear Log-Normal Attention, which applies degradation-conditioned temperature/bias modulation and cross-scale key/value augmentation to improve long-range context modeling with linear complexity. To couple the two streams, a ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation",
+      "url": "https://arxiv.org/abs/2612.19153",
+      "summary": "arXiv:2612.19153v1 Announce Type: new \nAbstract: Reinforcement learning (RL) can improve vision-language models (VLMs) that use visual tools, but a gain measured with tools available need not come from the tools. We study brain MRI lesion localisation: a 4B VLM reads one 2D slice, may run Python on its pixels for up to seven turns, and then answers with boxes and confidences. On the external NOVA benchmark, the tool benefit (AP@0.3 with minus without tools) rises from 2.5 points after supervised fine-tuning to 11.0 after RL in the principal run, and replacing tool outputs with a fixed placeholder or digit-resampled shams costs the RL checkpoint 3.2 and 4.2 points more than the supervised one. Two replicate RL runs raise the tool benefit less (by 0.9 and 3.2 points), through changes in both",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.CV",
+      "kind": "research",
+      "vertical": "media-generation",
+      "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+      "url": "https://arxiv.org/abs/2612.19155",
+      "summary": "arXiv:2612.19155v1 Announce Type: new \nAbstract: Earth observation (EO) archives continue to grow rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for important applications like agriculture, urban planning, and disaster response. Recent vision-language models (VLMs) show strong visual reasoning on general computer vision tasks, yet applying them to EO mapping workflows requires complex coordination of observations across resolutions, dates, and sensors. We present Distributed Imagery Reasoning Agents (DIRA), an open-source harness that coordinates parallel VLM agents to annotate EO imagery inside an active-learning loop. Here, agent annotations create a training set for a mapping mode",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "summary": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "summary": "arXiv:2612.19057v1 Announce Type: new \nAbstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance. Bot",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "summary": "arXiv:2612.19067v1 Announce Type: new \nAbstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types. Each case introduces controlled concurrent participants whose actions create incompatible requirements, ambiguous targets, or temporary ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "summary": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtere",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "summary": "arXiv:2612.19200v1 Announce Type: new \nAbstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstract generalizes the resulting causal chain into a transferable conditional avoidance rule by replacing task-specific identifiers with structural type variables, so that a single failure can inform structurally similar tasks in other domains. Integrate continually maintains the resulting rule set th",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "summary": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 2",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "summary": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage.\n  Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measu",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "summary": "arXiv:2612.19234v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public data",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "url": "https://arxiv.org/abs/2612.19275",
+      "summary": "arXiv:2612.19275v1 Announce Type: new \nAbstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative base case, uncertainty about missed events accounts for over 99\\% of sampling variance, giving a 37\\% relative standard error despite a million scored items, and nominal 95\\% intervals cover prevalence only 26\\% of the time. We examine three mitigations: allocating review using auxiliary classifier scores, pooling unflagged reviews across weeks, and ",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "url": "https://arxiv.org/abs/2612.19276",
+      "summary": "arXiv:2612.19276v1 Announce Type: new \nAbstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two communities remain poorly connected, leaving predictors slow to incorporate new experimental data and predictions struggling to reach wet-lab researchers. To bridge this divide, we present Agentic-TPH, a multi-agent framework establishing a virtual dry-wet loop across distributed laboratories. Specialized agents continuously curate binding data from new studies, retrain predictors and recommend candidate pMHCs and TCRs to researchers. Agentic-TPH assembled a cross-species paired TCR-pM",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "url": "https://arxiv.org/abs/2612.19277",
+      "summary": "arXiv:2612.19277v1 Announce Type: new \nAbstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack. We propose restorative swarming, in which a coordinated swarm of benevolent agents pressures a rogue with cooperative actions and reflective messages. To ask how any shift is maintained, we apply a phased protocol centered on a withdrawal phase, crossed with a memory-clearing manipulation (a laboratory diagnostic that wipes the rogue's context at withdrawal). Together they distinguish three operational patterns:",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "url": "https://arxiv.org/abs/2612.19294",
+      "summary": "arXiv:2612.19294v1 Announce Type: new \nAbstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong results when run; a factorial function, for example, returns 2 instead of 6. Regenerating the rewrites reproduces this failure. In practice, the flaw is inv",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+      "url": "https://arxiv.org/abs/2612.19310",
+      "summary": "arXiv:2612.19310v1 Announce Type: new \nAbstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently out of correctness as the definitions underneath it change. We treat both as reliability problems and address them in the agent's knowledge substrate, not its prompt. We present a metric-centered knowledge graph in which every question lands on one typed Metric node; the agent reads only that node's one-hop context -- guardrails, sliceable dimensions, the matched slice -- and delegates arithmetic to a deterministic engine that walks the derivation cone in full. Governance is a first-class node collected at every node the engine grounds through, so scope refusals and mandate",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Automating Auditing Games of Sandbagging",
+      "url": "https://arxiv.org/abs/2612.19345",
+      "summary": "arXiv:2612.19345v1 Announce Type: new \nAbstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-box and white-box techniques. We report three findings from our setting. First, agents can build such organisms, but with low reliability: across 40 red team runs with two red agents (Claude Opus 4.8, Claude Sonnet 5) and two domains, 16 organisms passed independent validation, and 6 runs took shortc",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+      "url": "https://arxiv.org/abs/2612.19368",
+      "summary": "arXiv:2612.19368v1 Announce Type: new \nAbstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization errors that accumulate across transformer blocks. We introduce ReCast, a block-wise preprocessing method that adapts weights to an existing quantizer while compensating for upstream quantization errors. Its core component, weight shaping, optimizes each block's floating-point weights to reconstruct full-precision block outputs from inputs produced by the quantized prefix. A token-balanced reconstruction loss mitigates the dominance of high-magnitude tokens, while a grid-attraction penalty promotes alignment with representable weight values. Jointly with weight shaping, pref",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+      "url": "https://arxiv.org/abs/2612.19399",
+      "summary": "arXiv:2612.19399v1 Announce Type: new \nAbstract: Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's practice philosophies, communication styles, and professional values. Through a survey (N=48) and interviews (N=6) with dietitians, we derived design requirements for proxy authoring and auditing and embodied them in ExTENDS, an AI-powered interactive system supporting non-technical domain experts in proxy creation and evaluation. Dietitians (N=12 system evaluation) preferred ExTENDS's structured scaffolding in authoring AI proxies and found ExTENDS-authored proxies better reflected clinicians' voic",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+      "url": "https://arxiv.org/abs/2612.19407",
+      "summary": "arXiv:2612.19407v1 Announce Type: new \nAbstract: Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream performance. We formalize two complementary diagnostics, motivated by separate unpublished pilot analyses. The residualization score removes the component of an embedding linearly predictable from a classical descriptor, then tests whether the residual improves downstream prediction. The bidirectional-probing asymmetry score measures, without using downstream labels, whether more descriptor information can be recovered from the embedding than vice versa. We identify a small-sample failure in residualization: its principal-component step can retain enough capacity to memorize its re",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+      "url": "https://arxiv.org/abs/2612.19411",
+      "summary": "arXiv:2612.19411v1 Announce Type: new \nAbstract: Reward curves over training updates hide the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token work the evolving policy generates. We measure this cost in 243 Qwen3 runs at 0.6B, 1.7B, and 4B parameters. We cross PPO, GRPO, and DAPO with synchronous, tail batching, and SortedRL style on-policy schedules, using three seeds for default comparisons and six workload sweeps per pair. We separately track attempted and accepted tokens, phase times, request idle, memory, and accuracy. Algorithm choice dominates. Synchronous PPO takes 237 seconds per update versus 168 for GRPO at 0.6B, and 414 versus 266 at 4B. Synchronous DAPO discards 58-62% of its generated response tokens. L",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.19412",
+      "summary": "arXiv:2612.19412v1 Announce Type: new \nAbstract: In speculative decoding (SD), draft model accuracy has been a primary determinant of end-to-end autoregressive LLM generation performance. However, training a centralized, general-purpose drafter may not be feasible for inference providers due to service-level agreement constraints and data privacy concerns. Consequently, individual entities train and provide specialized drafters tailored to their respective workload domains. The coexistence of multiple specialized drafters within a shared inference environment introduces hardware efficiency challenges, as their sequential execution increases the latency of the generation pipeline. To address these challenges, we propose a framework that leverages model merging to consolidate multiple domain",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    },
+    {
+      "source": "arxiv:cs.AI",
+      "kind": "research",
+      "vertical": "tools-agents",
+      "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+      "url": "https://arxiv.org/abs/2612.19414",
+      "summary": "arXiv:2612.19414v1 Announce Type: new \nAbstract: Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate, verification, and repair difficult to test. We introduce AJuG, a three-component blocks-world planning pipeline: Adda (multi-persona debate), Guru (solver-grounded verification), and Juggad (LLM-proposed, solver-verified constraint repair). We evaluate it on a hardened nine-task benchmark designed to expose performance differences. Across 10 trials per task, debate, with or without verification, provides no measurable benefit over a single LLM call in plan-or-infeasibility classification, even under compound constraints, adversarial preambles, and resource shortages. All four va",
+      "is_primary_source": true,
+      "shipped_artifact": false,
+      "published_at": "2026-12-16",
+      "signals": {}
+    }
+  ]
+}
